@@ -6,7 +6,7 @@ App(
     stack_size=2 * 1024,
     fap_icon="axon_on_10px.png",
     fap_category="Bluetooth",
-    fap_author=".leviathan",
+    fap_author=".kara",
     fap_version="1.0",
     fap_description="Turn on Axon Body Cameras",
     fap_icon_assets="icons",

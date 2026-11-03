@@ -71,8 +71,8 @@ The compiled FAP file will be available at:
 
 ## Credits
 
-**Created by .leviathan**
-- Email: leviathan@netslum.io
+**Created by .kara**
+- Email: kara@netslum.io
 
 This application is based on the work of the [AxonCadabra Android app](https://github.com/WithLoveFromMinneapolis/AxonCadabra). 
 
